@@ -1,7 +1,8 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"advancedsearch-options-pane-head": "ودھائی ڳول:",
@@ -19,6 +20,7 @@
 	"advancedsearch-field-fileh": "فائل لمبائی پکسلاں وچ",
 	"advancedsearch-field-sort": "چھانٹی ترتیب",
 	"advancedsearch-field-preview-sort": "ترتیب بمطابق $1",
+	"advancedsearch-help-subpageof": ";تفصیل\n:اوہناں ورقیاں دی تلاش کریندے جیہڑے ایں ورقے دے ذیلی ورقے ہن۔\n;درج ذیل دا خیال رکھو\n:* تساں ہک ویلے صرف ہک ورقے دے ذیلی ورقیاں دی تلاش کر سڳدے او۔\n:* ناں جاہ فلٹر وچ اوہ ناں جاہواں فعال کرݨ نہ بھلو جنہاں تئیں تساں اپݨی تلاش محدود کرݨ چاہندے او۔\n:* ورقہ ناں دے سامݨے ناں جاہ شامل نہ کرو، جیویں: <del><code>{{ns:project}}:Redirect</code></del>۔\n;مدد ورقہ\n:[https://www.mediawiki.org/wiki/Special:MyLanguage/Help:CirrusSearch#subpageof Subpageof]\n;عام تلاش وچ نحو مساوی\n:<code>subpageof:</code> ایندے بعد ورقہ ناں، جیویں <code>subpageof:Redirect</code>۔ جے والد ورقے وچ خالی جاہواں ہوون تاں دوہرے اقتباس ورتو: <code>subpageof:\"Requests for comment\"</code>۔",
 	"advancedsearch-inlanguage-default": "زبان چݨو",
 	"advancedsearch-filetype-section-types": "عمومی فائل قسماں",
 	"advancedsearch-filetype-section-image": "تصویر فارمیٹ",
@@ -41,10 +43,12 @@
 	"advancedsearch-sort-preview-create-timestamp-desc": "بݨاوݨ دی تریخ",
 	"advancedsearch-namespaces-search-in": "وچ ڳولو:",
 	"advancedsearch-namespaces-remember": "اڳلی ڳولاں کیتے چوݨ یاد رکھو",
+	"advancedsearch-namespaces-pane-preview-list": "ایں ویلے فعال ناں جاہ فلٹرز",
 	"advancedsearch-namespaces-preset-all": "یکے",
 	"advancedsearch-namespaces-preset-default": "پہلے کنوں طے تھیا ہویا",
 	"advancedsearch-namespaces-preset-general-help": "عمومی مدد",
 	"advancedsearch-namespaces-preset-discussion": "بحث مباحثہ",
 	"advancedsearch-namespaces-placeholder": "ناں جاہیں شامل۔۔۔",
-	"prefs-advancedsearch": "اضافی ڳول"
+	"prefs-advancedsearch": "اضافی ڳول",
+	"advancedsearch-preference-help": "Advanced Search {{#Special:Search}} ورقے تے ہک فارم شامل کریندے۔ ایہ تہاکوں مخصوص تلاشاں کرݨ ݙیندے، بھانویں تساں کوئی تلاش نحو نہ ڄاݨدے ہووو۔ ایہ ناں جاہواں چݨݨ دا طریقہ وی بدل ݙیندے۔"
 }
