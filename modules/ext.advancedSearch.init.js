@@ -311,11 +311,11 @@ $( () => {
 	// if using default namespaces, update the visible URL to include the namespaces that were used (T217445)
 	const defaultNamespaces = mw.config.get( 'advancedSearch.defaultNamespaces' );
 	if ( defaultNamespaces ) {
-		const queryParams = {};
+		const url = new URL( location.href );
 		defaultNamespaces.forEach( ( ns ) => {
-			queryParams[ 'ns' + ns ] = '1';
+			url.searchParams.set( 'ns' + ns, '1' );
 		} );
-		history.pushState( null, '', ( new mw.Uri() ).extend( queryParams ) );
+		history.pushState( null, '', url );
 	}
 
 	// remove old namespace selection item to avoid double ns parameters

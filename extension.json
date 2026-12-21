@@ -211,8 +211,7 @@
 			],
 			"dependencies": [
 				"ext.advancedSearch.searchtoken",
-				"ext.advancedSearch.elements",
-				"mediawiki.Uri"
+				"ext.advancedSearch.elements"
 			]
 		},
 		"ext.advancedSearch.SearchFieldUI": {
