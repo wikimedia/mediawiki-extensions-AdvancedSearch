@@ -2,8 +2,7 @@ import SearchPage from '../pageobjects/search.page.js';
 
 describe( 'Advanced Search', () => {
 
-	// FIXME fix or abandon test T413900
-	it.skip( 'adds search parameters to pagination links', async () => {
+	it( 'adds search parameters to pagination links', async () => {
 		await SearchPage.addExamplePages( 2 );
 		await SearchPage.open( {
 			limit: 1,
@@ -13,8 +12,13 @@ describe( 'Advanced Search', () => {
 		} );
 		await ( await $( '.searchresults' ) ).waitForExist();
 
-		for ( const link of await SearchPage.getSearchPaginationLinks() ) {
-			await expect( await link.getAttribute( 'href' ) ).toContain( 'advancedSearch-current' );
+		// There are pager buttons above and below the results
+		for ( const position of [ 'top', 'bottom' ] ) {
+			const links = await SearchPage.getSearchPaginationLinks( position );
+			await expect( links.length ).toBeGreaterThan( 0 );
+			for ( const link of links ) {
+				await expect( await link.getAttribute( 'href' ) ).toContain( 'advancedSearch-current' );
+			}
 		}
 	} );
 } );

@@ -147,8 +147,11 @@ class SearchPage extends Page {
 		};
 	}
 
-	async getSearchPaginationLinks() {
-		return $$( '.mw-search-pager-bottom a' );
+	/**
+	 * @param {string} position 'top' or 'bottom'
+	 */
+	async getSearchPaginationLinks( position ) {
+		return $$( `.mw-search-pager-${ position } a[href]` );
 	}
 
 	get searchPreviewItems() {

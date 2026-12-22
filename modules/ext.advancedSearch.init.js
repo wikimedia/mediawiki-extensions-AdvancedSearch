@@ -93,7 +93,9 @@ const updateSearchResultLinks = function ( currentState ) {
 	}
 
 	if ( extraParams ) {
-		$( '.mw-prevlink, .mw-nextlink, .mw-numlink' ).attr( 'href', ( i, href ) => href + extraParams );
+		// The pager buttons above and below the results; disabled buttons have no href
+		$( '.mw-search-pager-top a[href], .mw-search-pager-bottom a[href]' )
+			.attr( 'href', ( i, href ) => href + extraParams );
 	}
 };
 
