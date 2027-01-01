@@ -89,6 +89,8 @@
 	"advancedsearch-sort-preview-create-timestamp-desc": "date de création",
 	"advancedsearch-sort-preview-title-natural-asc": "alphabétique",
 	"advancedsearch-sort-preview-title-natural-desc": "alphabétique (descendant)",
+	"advancedsearch-sort-preview-incoming-links-asc": "la moins liée",
+	"advancedsearch-sort-preview-incoming-links-desc": "la plus liée",
 	"advancedsearch-sort-preview-random": "aléatoire",
 	"advancedsearch-namespaces-search-in": "Rechercher dans :",
 	"advancedsearch-namespaces-remember": "Conserver la sélection pour les recherches futures",
